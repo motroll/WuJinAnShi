@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 《雾港·暗潮》卡牌配置：运行时由 core/cardconfig.ts 解析并覆盖 FH.CARDS。
+     改牌只改这里 + 重新构建，不用动 data.ts。data.ts 里的同名定义作为兜底。 -->
+<cards version="1" note="17 种首局池见 STARTER_KEYS，20 种全池共 75 张">
+
+  <!-- 基本牌 -->
+  <card key="strike" name="击" type="basic" copies="20">
+    对攻击范围内一名角色使用。目标需打出一张「挡」，否则受到 1 点伤害。每回合限用一次。
+  </card>
+  <card key="block" name="挡" type="basic" copies="14">
+    抵消一张「击」。只能响应，不能主动打出。
+  </card>
+  <card key="heal" name="药" type="basic" copies="6">
+    令一名已受伤的角色回复 1 点体力；也可用于救治濒死角色。
+  </card>
+
+  <!-- 普通锦囊 -->
+  <card key="probe" name="探灯" type="trick" copies="5">
+    摸两张牌。
+  </card>
+  <card key="dismantle" name="拆械" type="trick" copies="4">
+    弃置一名其他角色区域内（手牌/装备/判定）的一张牌。
+  </card>
+  <card key="seize" name="夺取" type="trick" copies="3">
+    获得距离 1 以内一名其他角色区域内的一张牌。
+  </card>
+  <card key="duel" name="对峙" type="trick" copies="3">
+    与目标轮流打出「击」，先打不出的一方受到另一方 1 点伤害。
+  </card>
+  <card key="surge" name="潮涌" type="trick" copies="2">
+    所有其他角色依次打出「挡」，否则受到你造成的 1 点伤害。
+  </card>
+  <card key="supply" name="补给" type="trick" copies="2">
+    令一名角色摸两张牌。
+  </card>
+
+  <!-- 延时锦囊 -->
+  <card key="ember" name="火种" type="delayed" copies="3">
+    置于目标判定区。其判定阶段判定：若结果不为「焰」，受到你造成的 1 点火焰伤害。
+  </card>
+  <card key="blackout" name="封灯" type="delayed" copies="2">
+    置于目标判定区。其判定阶段判定：若结果不为「雾」，跳过摸牌阶段。
+  </card>
+
+  <!-- 装备 · 武器 -->
+  <card key="crowbar" name="撬棍" type="equip" slot="weapon" range="2" copies="1">攻击范围 2。</card>
+  <card key="harpoon" name="渔叉" type="equip" slot="weapon" range="3" copies="1">攻击范围 3。</card>
+  <card key="steambow" name="蒸汽弩" type="equip" slot="weapon" range="4" copies="1">攻击范围 4。锁定：你的手牌上限 -1。</card>
+  <card key="guillotine" name="闸刀" type="equip" slot="weapon" range="1" copies="1">锁定：你使用「击」造成的伤害 +1。</card>
+
+  <!-- 装备 · 防具 -->
+  <card key="fogcloak" name="雾灯罩" type="equip" slot="armor" copies="1">
+    当你需要使用「挡」时，可判定：若为「雾」或「潮」，视为使用一张「挡」。
+  </card>
+  <card key="ironvest" name="铁皮护胸" type="equip" slot="armor" copies="1">
+    锁定：你受到的火焰伤害 -1。
+  </card>
+  <card key="whalebone" name="鲸骨甲" type="equip" slot="armor" copies="1">
+    锁定：其他角色计算与你的距离 +1。
+  </card>
+
+  <!-- 装备 · 载具 -->
+  <card key="skiff" name="窄体快艇" type="equip" slot="mount" copies="2">
+    锁定：你计算与其他角色的距离 -1。
+  </card>
+  <card key="barge" name="铁壳驳船" type="equip" slot="mount" copies="2">
+    锁定：其他角色计算与你的距离 +1。
+  </card>
+</cards>
